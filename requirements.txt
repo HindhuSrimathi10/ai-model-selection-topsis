@@ -1,0 +1,7 @@
+pandas
+numpy
+matplotlib
+streamlit
+datasets
+scikit-learn
+rouge-score
