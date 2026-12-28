@@ -19,9 +19,6 @@ streamlit run app/streamlit_app.py
 - `notebooks/` EDA and experiments
 - `docs/` requirements and reports
 
-## Team split
-- Member 1: data, preprocessing, evaluation  -> `src/preprocess.py`, `src/evaluate.py`
-- Member 2: TOPSIS engine, dashboard, docs    -> `src/topsis.py`, `app/`
 
 ## Datasets
 - xRouteBench (model prices, latency, quality) - Hugging Face
