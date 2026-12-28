@@ -1,6 +1,6 @@
 # Multi-Criteria AI Model Selection for Business Workloads Using TOPSIS
 
-Two-member project. Rank AI models for a business workload using TOPSIS across
+Rank AI models for a business workload using TOPSIS across
 accuracy, cost, latency and reliability, under budget and constraint filters.
 
 ## Setup
